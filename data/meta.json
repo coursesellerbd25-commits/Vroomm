@@ -1,0 +1,22 @@
+{
+  "logo": "/img/logo.svg",
+  "menus": [
+    {
+      "page": "Call or Text to Book (323) 944-7238",
+      "url": "tel:3239447238"
+    },
+    {
+      "page": "Book Online",
+      "target": "_blank",
+      "url": "https://squareup.com/appointments/book/afwc68r654y6i1/L8VCJCD01JR06/services"
+    },
+    {
+      "page": "Our Services",
+      "url": "/services"
+    },
+    {
+      "page": "Our Team",
+      "url": "/team"
+    }
+  ]
+}

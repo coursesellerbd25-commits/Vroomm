@@ -12,9 +12,5 @@ You can preview this site at [irondetailing.netlify.app](https://irondetailing.n
   * To build the website, run `npm run build` and it will output to the `.next` folder.
 
 
-## License 🤝
-[MIT](./LICENSE)
-
-
 ## Appreciation 🙏
   * [next-dev-studio template](https://github.com/lwz7512/next-dev-studio) by [lwz7512](https://github.com/lwz7512)
